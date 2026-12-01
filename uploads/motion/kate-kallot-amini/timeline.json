@@ -1,0 +1,167 @@
+{
+ "total": 183.99,
+ "scenes": [
+  {
+   "s": 0.0,
+   "e": 25.02,
+   "first": 0
+  },
+  {
+   "s": 25.02,
+   "e": 47.64,
+   "first": 4
+  },
+  {
+   "s": 47.64,
+   "e": 65.55,
+   "first": 7
+  },
+  {
+   "s": 65.55,
+   "e": 85.14,
+   "first": 9
+  },
+  {
+   "s": 85.14,
+   "e": 103.21,
+   "first": 11
+  },
+  {
+   "s": 103.21,
+   "e": 118.86,
+   "first": 13
+  },
+  {
+   "s": 118.86,
+   "e": 145.94,
+   "first": 16
+  },
+  {
+   "s": 145.94,
+   "e": 166.02,
+   "first": 19
+  },
+  {
+   "s": 166.02,
+   "e": 183.99,
+   "first": 21
+  }
+ ],
+ "cues": [
+  {
+   "s": 0.8,
+   "e": 5.75,
+   "t": "Kate Kallot et Amini AI : l'Afrique peut-elle construire une intelligence artificielle souveraine ?"
+  },
+  {
+   "s": 6.2,
+   "e": 12.6,
+   "t": "Kate Kallot est une entrepreneuse franco-centrafricaine, fondatrice et PDG d'Amini AI, à Nairobi, au Kenya."
+  },
+  {
+   "s": 13.05,
+   "e": 15.97,
+   "t": "Avant Amini, elle a travaillé chez Nvidia, Intel et Arm."
+  },
+  {
+   "s": 16.42,
+   "e": 24.57,
+   "t": "Elle a quitté la Silicon Valley pour développer une IA pensée depuis l'Afrique, pour l'Afrique et pour les réalités du Sud global."
+  },
+  {
+   "s": 25.47,
+   "e": 34.2,
+   "t": "Fondée en 2022 à Nairobi, Amini AI construit des infrastructures de données souveraines pour les gouvernements, entreprises et institutions africaines."
+  },
+  {
+   "s": 34.65,
+   "e": 40.75,
+   "t": "Ses data centers modulaires peuvent être déployés rapidement, même là où l'électricité est instable."
+  },
+  {
+   "s": 41.2,
+   "e": 47.19,
+   "t": "L'enjeu dépasse la localisation de serveurs : collecter, héberger, sécuriser, exploiter et gouverner ses données."
+  },
+  {
+   "s": 48.09,
+   "e": 55.43,
+   "t": "En novembre 2026, Kate Kallot a dévoilé Soma, un modèle d'IA dont le nom signifie « lire » en swahili."
+  },
+  {
+   "s": 55.88,
+   "e": 65.1,
+   "t": "Soma-1X Lite est en accès libre : il ne s'agit plus d'adapter des modèles étrangers, mais de concevoir une IA ancrée dans les besoins du continent."
+  },
+  {
+   "s": 66.0,
+   "e": 73.61,
+   "t": "L'Afrique représente près de 20 % de la population mondiale, mais moins de 1 % des données d'entraînement de l'IA."
+  },
+  {
+   "s": 74.06,
+   "e": 84.69,
+   "t": "Langues, contextes et usages locaux sont sous-représentés : biais et décisions inadaptées, notamment en finance, santé, administration ou justice."
+  },
+  {
+   "s": 85.59,
+   "e": 93.14,
+   "t": "La souveraineté cognitive va au-delà de la souveraineté numérique : comprendre, contrôler et encadrer les systèmes qui influencent ses décisions."
+  },
+  {
+   "s": 93.59,
+   "e": 102.76,
+   "t": "Pour GSF, elle repose sur trois piliers : cartographier les risques invisibles, tracer la décision, gouverner l'IA de façon proactive."
+  },
+  {
+   "s": 103.66,
+   "e": 106.27,
+   "t": "Trois questions concrètes. Où sont hébergées les données ?"
+  },
+  {
+   "s": 106.72,
+   "e": 109.06,
+   "t": "Qui entraîne, ajuste et met à jour le modèle ?"
+  },
+  {
+   "s": 109.51,
+   "e": 118.41,
+   "t": "Comment expliquer et auditer une décision algorithmique ? Sans traçabilité, l'IA devient une boîte noire juridique et opérationnelle."
+  },
+  {
+   "s": 119.31,
+   "e": 129.89,
+   "t": "Pour les banques, fintechs et entreprises de l'espace OHADA, l'IA doit s'intégrer dans une architecture de gouvernance, de contrôle et de responsabilité."
+  },
+  {
+   "s": 130.34,
+   "e": 138.1,
+   "t": "Cinq enjeux : données clients, crédit et KYC, fraude et blanchiment, contrats OHADA, continuité d'activité."
+  },
+  {
+   "s": 138.55,
+   "e": 145.49,
+   "t": "Chacun appelle une réponse : cartographie des flux, documentation du modèle, traçabilité, validation humaine, redondance."
+  },
+  {
+   "s": 146.39,
+   "e": 155.26,
+   "t": "L'Union africaine a élaboré une stratégie continentale sur l'IA, et plusieurs États, dont le Kenya, développent leurs propres politiques."
+  },
+  {
+   "s": 155.71,
+   "e": 165.57,
+   "t": "L'enjeu n'est pas de rejeter les technologies mondiales, mais de pouvoir négocier, intégrer, auditer et, au besoin, remplacer les composants essentiels."
+  },
+  {
+   "s": 166.47,
+   "e": 176.31,
+   "t": "La question n'est plus « devons-nous utiliser l'IA ? » mais : quelles données, quel modèle, quelle gouvernance, quelle juridiction, quel contrôle ?"
+  },
+  {
+   "s": 176.76,
+   "e": 182.39,
+   "t": "Analyse complète de GSF Consulting International : Audit de Souveraineté Cognitive."
+  }
+ ]
+}
