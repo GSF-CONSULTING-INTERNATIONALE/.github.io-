@@ -1,6 +1,5 @@
 ---
 layout: post
-published: false
 title: "LBC/FT au Bénin : trois textes récents et un dossier notarial qui en mesure la portée"
 meta_title: "LBC/FT au Bénin : textes récents, registre des bénéficiaires effectifs et effectivité"
 meta_description: "Loi n° 2024-01, ACSIM, registre des bénéficiaires effectifs : lecture des textes LBC/FT récents du Bénin à l’aune d’un dossier notarial resté sans décision."
