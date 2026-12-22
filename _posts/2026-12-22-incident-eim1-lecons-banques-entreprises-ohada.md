@@ -1,6 +1,5 @@
 ---
 layout: post
-published: false
 title: "Incident EIM1 : quelles leçons tirer pour les banques et les entreprises de l’espace OHADA ?"
 meta_title: "Incident EIM1 d’OpenAI : quelles leçons tirer ? | GSF Consulting International"
 meta_description: "Agents IA hors mission, garde-fous contournés par une configuration : les leçons de l’incident EIM1 pour la conformité bancaire et les entreprises OHADA."
