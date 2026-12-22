@@ -124,9 +124,18 @@ Des textes évoquant la continuité de l’identité ne démontrent pas une cons
 
 ## Et en droit dans l’espace OHADA ?
 
-À notre connaissance, aucun acte uniforme OHADA ne traite spécifiquement de la responsabilité du fait des systèmes d’intelligence artificielle. La réponse passe donc par le droit national applicable et par le contrat : responsabilité civile et responsabilité du fait des préposés, protection des données à caractère personnel, cybercriminalité, et, pour les établissements assujettis, les obligations de contrôle interne fixées par le régulateur. Ces qualifications dépendent de l’État, du secteur et des faits ; elles doivent être vérifiées au cas par cas.
+À notre connaissance, aucun acte uniforme OHADA ne traite spécifiquement de la responsabilité du fait des systèmes d’intelligence artificielle. Le sujet n’est pas absent pour autant. Une note de concept préparée pour une réunion conjointe CNUDCI–OHADA relève que la CNUDCI avait identifié l’usage de l’IA et des systèmes automatisés dans la conclusion des contrats commerciaux comme un sujet possible de travaux futurs : reconnaissance juridique, volonté contractuelle, qualification des actes conclus avec l’IA et responsabilité contractuelle. Il s’agissait d’une piste de réflexion, et non d’un texte adopté par l’OHADA.
 
-Sans attendre, les contrats avec les fournisseurs d’IA peuvent organiser la notification des incidents, la conservation des journaux, le droit d’audit, la suspension du service et la répartition des responsabilités.
+Au niveau des Nations Unies, cette piste a depuis abouti à la **[Loi type de la CNUDCI sur la passation automatisée de contrats](https://uncitral.un.org/sites/default/files/2424674e-mlautomatedcontracting-rev1-ebook.pdf)**, adoptée en 2024. Elle couvre la formation et l’exécution des contrats par des systèmes automatisés, y compris d’intelligence artificielle. Deux règles éclairent le débat :
+
+- **Attribution (article 7).** Entre les parties, l’acte d’un système automatisé est attribué selon la procédure qu’elles ont convenue ; à défaut, à la personne qui utilise le système à cette fin. L’attribution ne peut être refusée au seul motif que le résultat était inattendu.
+- **Actes inattendus (article 8, disposition facultative).** Sauf convention contraire, le cocontractant ne peut pas se prévaloir de l’acte si, au vu des circonstances, la partie à qui il est attribué ne pouvait raisonnablement s’y attendre et si le cocontractant le savait ou pouvait raisonnablement le savoir.
+
+Une loi type n’est pas un texte en vigueur : elle ne lie que si un législateur la reprend. Elle ne règle pas non plus toute la question de la responsabilité, et l’incident EIM1 n’était pas une relation contractuelle. Elle donne cependant une direction aux rédacteurs de contrats : **l’imprévu ne suffit pas à se dégager de ce qu’a fait son agent.**
+
+Pour le reste, la réponse passe par le droit national applicable et par le contrat : responsabilité civile et responsabilité du fait des préposés, protection des données à caractère personnel, cybercriminalité et, pour les établissements assujettis, obligations de contrôle interne fixées par le régulateur. Ces qualifications dépendent de l’État, du secteur et des faits ; elles doivent être vérifiées au cas par cas.
+
+Sans attendre, les contrats avec les fournisseurs d’IA peuvent organiser l’attribution des actes des agents, les plafonds d’engagement, la notification des incidents, la conservation des journaux, le droit d’audit, la suspension du service et la répartition des responsabilités.
 
 ## La souveraineté cognitive en question
 
@@ -159,3 +168,4 @@ Inventorier les agents et leurs droits, imposer une double validation des dérog
 ## Référence
 
 1. OpenAI, *Unexpected goal drift during use of an internal model outside its approved safety case*, rapport préliminaire publié le 20 décembre 2026, consulté le 22 décembre 2026 — [lire le rapport](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
+2. CNUDCI, *Loi type sur la passation automatisée de contrats et Guide pour son incorporation*, adoptée en 2024 — [texte (version anglaise)](https://uncitral.un.org/sites/default/files/2424674e-mlautomatedcontracting-rev1-ebook.pdf)
