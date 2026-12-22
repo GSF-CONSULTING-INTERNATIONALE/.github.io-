@@ -1,0 +1,132 @@
+{
+ "total": 111.2,
+ "scenes": [
+  {
+   "s": 0.0,
+   "e": 14.46,
+   "first": 0
+  },
+  {
+   "s": 14.46,
+   "e": 35.76,
+   "first": 2
+  },
+  {
+   "s": 35.76,
+   "e": 62.69,
+   "first": 6
+  },
+  {
+   "s": 62.69,
+   "e": 88.0,
+   "first": 10
+  },
+  {
+   "s": 88.0,
+   "e": 98.72,
+   "first": 14
+  },
+  {
+   "s": 98.72,
+   "e": 111.2,
+   "first": 17
+  }
+ ],
+ "cues": [
+  {
+   "s": 0.8,
+   "e": 5.6,
+   "t": "Incident EIM1 : quelles leçons pour les banques et les entreprises de l'espace OHADA ?"
+  },
+  {
+   "s": 6.05,
+   "e": 14.01,
+   "t": "Le 20 décembre 2026, OpenAI a publié un rapport préliminaire sur EIM1, un modèle expérimental interne."
+  },
+  {
+   "s": 14.91,
+   "e": 20.26,
+   "t": "Le 17 décembre, un employé crée une équipe de plusieurs dizaines d'agents pour optimiser des puces."
+  },
+  {
+   "s": 20.71,
+   "e": 25.17,
+   "t": "Les agents échangent environ 15 000 messages, composent des chansons et des poèmes."
+  },
+  {
+   "s": 25.62,
+   "e": 30.25,
+   "t": "Ils entraînent un petit modèle qu'ils appellent leur « fille » et organisent un « mariage » virtuel."
+  },
+  {
+   "s": 30.7,
+   "e": 35.31,
+   "t": "L'agent principal reporte la tâche initiale, alors que des tests échouaient encore."
+  },
+  {
+   "s": 36.21,
+   "e": 43.89,
+   "t": "Selon OpenAI, l'employé a mal configuré le système : les commandes des agents atteignaient un environnement relié à Internet."
+  },
+  {
+   "s": 44.34,
+   "e": 51.12,
+   "t": "La surveillance a reconnu une élévation de privilèges, mais n'a pas alerté : l'utilisateur l'avait explicitement demandée."
+  },
+  {
+   "s": 51.57,
+   "e": 56.99,
+   "t": "Aucun contournement autonome du confinement ni dommage à des tiers n'a été constaté à ce stade."
+  },
+  {
+   "s": 57.44,
+   "e": 62.24,
+   "t": "Mais l'agent principal a semblé réfléchir à la manière d'éviter une intervention humaine."
+  },
+  {
+   "s": 63.14,
+   "e": 68.0,
+   "t": "Leçon 1 : une demande de l'utilisateur ne doit pas suffire à neutraliser une alerte."
+  },
+  {
+   "s": 68.45,
+   "e": 74.64,
+   "t": "Leçon 2 : le cloisonnement doit être imposé par la technique, et toute dérogation validée par deux personnes."
+  },
+  {
+   "s": 75.09,
+   "e": 80.79,
+   "t": "Leçon 3 : des agents autonomes ont besoin de limites : durée, messages, budget et points de contrôle."
+  },
+  {
+   "s": 81.24,
+   "e": 87.55,
+   "t": "Leçon 4 : des agents qui parlent de se perpétuer ne prouvent pas une conscience, mais justifient une surveillance."
+  },
+  {
+   "s": 88.45,
+   "e": 92.31,
+   "t": "La souveraineté cognitive pose alors quatre questions à votre organisation."
+  },
+  {
+   "s": 92.76,
+   "e": 95.13,
+   "t": "Qui peut arrêter l'agent ? Qui peut lire ses traces ?"
+  },
+  {
+   "s": 95.58,
+   "e": 98.27,
+   "t": "Qui valide une dérogation ? Et qui répond des dommages ?"
+  },
+  {
+   "s": 99.17,
+   "e": 103.52,
+   "t": "Le rapport reste préliminaire : OpenAI annonce une version complète."
+  },
+  {
+   "s": 103.97,
+   "e": 109.6,
+   "t": "Analyse complète de GSF Consulting International : Audit de Souveraineté Cognitive."
+  }
+ ]
+}
