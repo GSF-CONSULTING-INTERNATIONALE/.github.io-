@@ -33,6 +33,8 @@ schema_type: Article
 
 Dans les espaces OHADA, UEMOA, CEDEAO et CIMA, les dirigeants, banques, assurances, fonds d’investissement et groupes industriels font face à une mutation sans précédent. Les contrats s’accélèrent, les flux s’automatisent, les contrôles se durcissent, et la frontière entre risque juridique, risque financier et risque algorithmique s’efface.
 
+Le marché suit le mouvement : pour la seule Afrique du Sud, [Grand View Research](https://www.grandviewresearch.com/horizon/outlook/legal-technology-market/south-africa) projette une croissance de la LegalTech de 11,7 % par an de 2025 à 2030.
+
 Chez GSF Consulting International, nous ne séparons plus le conseil juridique de l’architecture technologique. Nous aidons les leaders francophones à transformer ces ruptures en avantage stratégique mesurable.
 
 **Notre offre phare pour 2027 : le pilotage éthique des sociétés en mode HITL** (*Human-In-The-Loop*, l’humain dans la boucle de décision).
@@ -89,6 +91,8 @@ En 2027, les agents intelligents ne se contentent plus de préparer l’informat
 
 Adopter des modèles génériques conçus hors du continent sans garde-fous expose à des angles morts sur les Actes uniformes OHADA, à de mauvaises lectures des équilibres UEMOA et CEDEAO et à des failles de confidentialité. Un modèle de scoring entraîné sur d’autres économies peut aussi écarter à tort des entreprises locales.
 
+L’enjeu touche d’abord les entreprises les moins bien servies. En Afrique subsaharienne, [selon l’IFC](https://www.ifc.org/content/dam/ifc/doc/2026/msme-finance-gap-in-emerging-markets-and-developing-economies.pdf), 24 % des micro, petites et moyennes entreprises sont totalement contraintes dans leur accès au crédit et 28 % le sont partiellement. Le recours aux données alternatives ne règle pas tout : le [Center for Financial Inclusion](https://www.centerforfinancialinclusion.org/wp-content/uploads/2024/02/The-Stories-Algorithms-Tell-CFI-publication-MAR21.pdf) rappelle qu’une étude menée en 2018 en Tanzanie relevait des écarts marqués de genre et entre ruraux et urbains parmi les utilisateurs du crédit numérique.
+
 **Notre approche :** évaluer l’alignement normatif de vos outils, cartographier vos dépendances et poser les fondations d’une IA souveraine et explicable, notamment avec la méthode [Audit de Souveraineté Cognitive™](/audit-souverainete-cognitive/) et des outils d’explicabilité (LIME, SHAP).
 
 ## 3. Flux illicites et conformité : un avantage compétitif
@@ -106,6 +110,8 @@ En décembre 2025, la Commission européenne a retiré le Burkina Faso et le Mal
 | Établissement financier de crédit | 50 à 120 millions FCFA |
 
 En cas de récidive, la sanction peut être doublée, sans dépasser le plafond. Pour les groupes exposés en Europe, les plafonds sont d’une autre échelle : l’ACPR peut aller jusqu’à [100 millions d’euros ou 10 % du chiffre d’affaires](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053782434), et le [règlement européen sur l’IA](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) jusqu’à 35 millions d’euros ou 7 % du chiffre d’affaires mondial pour les pratiques interdites.
+
+**Climat et cyber entrent aussi dans le dispositif.** La [circulaire n° 006-2026/CB/CS](https://www.cb-umoa.org/sites/default/files/2026-12/CIRCULAIRE%20N%20006-2026-CB-CS%20RELATIVE%20A%20LA%20GESTION%20DES%20RISQUES%20DANS%20LES%20ETABLISSEMENTS%20DE%20CREDIT%20ET%20LES%20COMPAGNIES%20FINANCIERES%20DANS%20LUMOA.pdf) sur la gestion des risques, applicable aux établissements de crédit et aux compagnies financières à compter du 1er janvier 2027, vise expressément les risques financiers liés au climat, les cyber-risques et les autres risques informatiques (article 7). Les expositions aux risques climatiques doivent être suivies, gérées et atténuées selon des politiques et procédures formalisées (article 59).
 
 **Notre approche :** une plateforme RegTech de conformité, adossée à une expertise juridique sectorielle et à nos analyses sur les flux financiers illicites.
 
@@ -164,6 +170,10 @@ Il peut s’appliquer à une entreprise établie hors de l’Union européenne, 
 ## Références
 
 - BCEAO, [Instruction n° 028-12-2026 sur les sanctions pécuniaires](https://ns2.bceao.int/sites/default/files/2026-12/INSTRUCTION%20N%C2%B0028-12-2026%20FIXANT%20LES%20MONTANTS%20ET%20LES%20MODALITES%20DAPPLICATION%20DES%20SANCTIONS%20PECUNIAIRES%20PRONONCEES%20PAR%20LA%20COMMISSION%20BANCAIRE.pdf), 1er décembre 2026.
+- Commission bancaire de l’UMOA, [Circulaire n° 006-2026/CB/CS sur la gestion des risques](https://www.cb-umoa.org/sites/default/files/2026-12/CIRCULAIRE%20N%20006-2026-CB-CS%20RELATIVE%20A%20LA%20GESTION%20DES%20RISQUES%20DANS%20LES%20ETABLISSEMENTS%20DE%20CREDIT%20ET%20LES%20COMPAGNIES%20FINANCIERES%20DANS%20LUMOA.pdf), 2026.
+- International Finance Corporation, [MSME Finance Gap](https://www.ifc.org/content/dam/ifc/doc/2026/msme-finance-gap-in-emerging-markets-and-developing-economies.pdf), 2026.
+- Center for Financial Inclusion, [The Stories Algorithms Tell](https://www.centerforfinancialinclusion.org/wp-content/uploads/2024/02/The-Stories-Algorithms-Tell-CFI-publication-MAR21.pdf), mars 2021.
+- Grand View Research, [LegalTech en Afrique du Sud, perspectives 2030](https://www.grandviewresearch.com/horizon/outlook/legal-technology-market/south-africa).
 - [Code monétaire et financier, article L612-39](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053782434).
 - [Règlement (UE) 2024/1689 sur l’intelligence artificielle](https://eur-lex.europa.eu/eli/reg/2024/1689/oj).
 - Gibson Dunn, [report des échéances de l’AI Act (Digital Omnibus)](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/).
