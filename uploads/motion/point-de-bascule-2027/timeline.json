@@ -1,0 +1,92 @@
+{
+ "total": 68.71,
+ "scenes": [
+  {
+   "s": 0.0,
+   "e": 13.31,
+   "first": 0
+  },
+  {
+   "s": 13.31,
+   "e": 30.98,
+   "first": 2
+  },
+  {
+   "s": 30.98,
+   "e": 57.66,
+   "first": 5
+  },
+  {
+   "s": 57.66,
+   "e": 68.71,
+   "first": 11
+  }
+ ],
+ "cues": [
+  {
+   "s": 0.8,
+   "e": 6.73,
+   "t": "2027 : le point de bascule où droit africain et IA deviennent indissociables."
+  },
+  {
+   "s": 7.18,
+   "e": 12.86,
+   "t": "La compétitivité se jugera à la capacité d'unir droit des affaires et intelligence artificielle."
+  },
+  {
+   "s": 13.76,
+   "e": 19.6,
+   "t": "Notre offre phare pour 2027 : le pilotage éthique des sociétés en mode HITL."
+  },
+  {
+   "s": 20.05,
+   "e": 24.91,
+   "t": "HITL, pour « Human-In-The-Loop » : l'humain reste dans la boucle de décision."
+  },
+  {
+   "s": 25.36,
+   "e": 30.53,
+   "t": "Charte de gouvernance, seuils de validation humaine, traçabilité et clauses de responsabilité."
+  },
+  {
+   "s": 31.43,
+   "e": 34.24,
+   "t": "Six défis. Un : garder la maîtrise humaine des décisions."
+  },
+  {
+   "s": 34.69,
+   "e": 38.79,
+   "t": "Deux : la souveraineté cognitive face aux IA importées."
+  },
+  {
+   "s": 39.24,
+   "e": 43.63,
+   "t": "Trois : la conformité LCB-FT, critère d'accès aux correspondants bancaires."
+  },
+  {
+   "s": 44.08,
+   "e": 47.73,
+   "t": "Quatre : le recouvrement à grande échelle, dans le cadre OHADA."
+  },
+  {
+   "s": 48.18,
+   "e": 51.79,
+   "t": "Cinq : sécuriser les investissements dans un monde à plusieurs normes."
+  },
+  {
+   "s": 52.24,
+   "e": 57.21,
+   "t": "Six : rendre ses systèmes d'IA auditables devant les investisseurs."
+  },
+  {
+   "s": 58.11,
+   "e": 60.48,
+   "t": "Banques, assureurs, fonds : chacun a son parcours."
+  },
+  {
+   "s": 60.93,
+   "e": 67.11,
+   "t": "GSF Consulting International : construisons une croissance souveraine, conforme et résiliente."
+  }
+ ]
+}
