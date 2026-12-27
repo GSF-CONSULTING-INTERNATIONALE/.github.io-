@@ -97,6 +97,16 @@ L’automatisation de la conformité (LCB-FT, KYC et, pour les groupes concerné
 
 En décembre 2025, la Commission européenne a retiré le Burkina Faso et le Mali de sa liste des pays tiers à haut risque. Ces listes continuent d’évoluer, et la qualité du dispositif LCB-FT pèse sur l’accès aux correspondants bancaires internationaux.
 
+**Ce qui change au 1er janvier 2027 dans l’UMOA :** l’[instruction BCEAO n° 028-12-2026](https://ns2.bceao.int/sites/default/files/2026-12/INSTRUCTION%20N%C2%B0028-12-2026%20FIXANT%20LES%20MONTANTS%20ET%20LES%20MODALITES%20DAPPLICATION%20DES%20SANCTIONS%20PECUNIAIRES%20PRONONCEES%20PAR%20LA%20COMMISSION%20BANCAIRE.pdf) du 1er décembre 2026 fixe de nouvelles fourchettes de sanctions pécuniaires prononcées par la Commission bancaire. Elles visent notamment les manquements en matière de gouvernance, de gestion des risques, de contrôle interne et de LCB-FT.
+
+| Établissement | Sanction pécuniaire |
+|---|---|
+| Banque d’importance systémique régionale, holding bancaire, compagnie financière | 250 à 750 millions FCFA |
+| Autre banque | 150 à 450 millions FCFA |
+| Établissement financier de crédit | 50 à 120 millions FCFA |
+
+En cas de récidive, la sanction peut être doublée, sans dépasser le plafond. Pour les groupes exposés en Europe, les plafonds sont d’une autre échelle : l’ACPR peut aller jusqu’à [100 millions d’euros ou 10 % du chiffre d’affaires](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053782434), et le [règlement européen sur l’IA](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) jusqu’à 35 millions d’euros ou 7 % du chiffre d’affaires mondial pour les pratiques interdites.
+
 **Notre approche :** une plateforme RegTech de conformité, adossée à une expertise juridique sectorielle et à nos analyses sur les flux financiers illicites.
 
 ## 4. Recouvrement de créances à l’échelle, dans le cadre OHADA
@@ -117,6 +127,8 @@ L’été 2026 l’illustre : en juillet, la CIMA a renforcé les conditions de 
 
 Les comités d’investissement ont des raisons d’examiner vos systèmes d’IA avec la même exigence que vos états financiers. La norme ISO/IEC 42001 s’affirme comme une référence pour le management de l’intelligence artificielle.
 
+La certification n’est pas encore la règle. En août 2026, l’éditeur [Theta Lake](https://thetalake.com/blog/the-standards-for-ai-trust-in-security-and-compliance/) relevait que, dans le *Magic Quadrant* de Gartner auquel il participe, plus de la moitié des fournisseurs mettant en avant des fonctions d’IA ne détenaient pas la certification ISO/IEC 42001. Il s’agit du décompte d’un acteur de ce marché, limité à ce seul classement, et non d’une étude de Gartner.
+
 **Notre approche :** un audit d’auditabilité algorithmique (ASC™), aligné sur ISO/IEC 42001, pour préparer vos levées de fonds, cessions et ouvertures de lignes de crédit.
 
 ## Ce que nous avons déjà éprouvé
@@ -128,6 +140,17 @@ Les comités d’investissement ont des raisons d’examiner vos systèmes d’I
 
 Voir [nos références et preuves](/references-et-preuves/).
 
+## Questions fréquentes
+
+**Qu’est-ce que le pilotage en mode HITL ?**
+C’est une organisation où l’IA prépare et propose, tandis qu’un humain identifié valide, corrige ou bloque les décisions au-delà de seuils définis à l’avance, avec une trace de chaque validation.
+
+**Toutes les décisions doivent-elles être validées par un humain ?**
+Non. Les seuils se fixent selon le risque : montant, effet sur les droits d’une personne, caractère réversible ou non de la décision.
+
+**L’AI Act concerne-t-il une entreprise africaine ?**
+Il peut s’appliquer à une entreprise établie hors de l’Union européenne, notamment lorsque les résultats de son système d’IA sont utilisés dans l’Union. Une analyse au cas par cas est nécessaire.
+
 ## Passez à l’action selon votre profil
 
 - **Banque ou institution financière :** sécurisez vos modèles de scoring, organisez la supervision humaine et automatisez votre conformité. [Planifier un diagnostic bancaire](/contact/)
@@ -135,3 +158,18 @@ Voir [nos références et preuves](/references-et-preuves/).
 - **Fonds ou investisseur international :** intégrez l’auditabilité algorithmique à vos *due diligences* et sécurisez vos montages. [Demander une due diligence IA et juridique](/contact/)
 
 **Construisons ensemble une croissance souveraine, conforme et résiliente.** [Réserver un entretien confidentiel](/contact/)
+
+*Faites le point sur vos dépendances avec l’[Audit de Souveraineté Cognitive™](/audit-souverainete-cognitive/) ou parcourez [nos autres analyses](/analyses/).*
+
+## Références
+
+- BCEAO, [Instruction n° 028-12-2026 sur les sanctions pécuniaires](https://ns2.bceao.int/sites/default/files/2026-12/INSTRUCTION%20N%C2%B0028-12-2026%20FIXANT%20LES%20MONTANTS%20ET%20LES%20MODALITES%20DAPPLICATION%20DES%20SANCTIONS%20PECUNIAIRES%20PRONONCEES%20PAR%20LA%20COMMISSION%20BANCAIRE.pdf), 1er décembre 2026.
+- [Code monétaire et financier, article L612-39](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053782434).
+- [Règlement (UE) 2024/1689 sur l’intelligence artificielle](https://eur-lex.europa.eu/eli/reg/2024/1689/oj).
+- Gibson Dunn, [report des échéances de l’AI Act (Digital Omnibus)](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/).
+- Commission européenne, [mise à jour de la liste des pays à haut risque](https://finance.ec.europa.eu/news/european-commission-updates-list-high-risk-countries-strengthen-international-fight-against-2025-12-04_en), 4 décembre 2025.
+- Atlas Magazine, [réforme CIMA des dividendes et de la micro-assurance](https://www.atlas-mag.net/en/articles/cima-introduces-new-dividend-distribution-and-microinsurance-regulatory-reforms), 2026.
+- OHADA, [communiqué final de la 61e session du Conseil des ministres](https://www.ohada.org/communique-final-61%E1%B5%89-session-du-conseil-des-ministres-de-lohada/), 28 juillet 2026.
+- Financial Afrik, [l’encadrement des cryptoactifs dans l’UEMOA](https://www.financialafrik.com/2026/08/26/lencadrement-des-cryptoactifs-dans-luemoa-entre-innovation-financiere-et-preservation-de-la-stabilite-monetaire/), 26 août 2026.
+- ISO, [norme ISO/IEC 42001](https://www.iso.org/standard/81230.html).
+- Theta Lake, [ISO 42001 et confiance dans l’IA](https://thetalake.com/blog/the-standards-for-ai-trust-in-security-and-compliance/), 13 août 2026.
