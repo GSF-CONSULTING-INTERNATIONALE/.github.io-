@@ -351,4 +351,4 @@ Nous explorerons 4 scénarios de rupture/résilience :
 [^3]: **Rapport PAPSS 2025** (Afreximbank). Mécanismes techniques et ISO 20022.  
 [^4]: **Guide de gestion des risques environnementaux et sociaux** (Commission Bancaire UMOA, 2020 + mise à jour 2026). Stress-tests carbone.
 
-© 2026 GSF Consulting International — Analyses réservées à des fins d’information générale. Toute reproduction partielle ou totale est soumise à autorisation expresse. **[Mentions légales](https://gsfconsultinginternational.com/mentions-legales/)**. **[Politique de confidentialité](https://gsfconsultinginternational.com/politique-confidentialite/)**.
+© 2026 GSF Consulting International — Analyses réservées à des fins d’information générale. Toute reproduction partielle ou totale est soumise à autorisation expresse. **[Mentions légales](https://gsfconsultinginternational.com/mentions-legales/)**. **[Politique de confidentialité](https://gsfconsultinginternational.com/politique-de-confidentialite/)**.

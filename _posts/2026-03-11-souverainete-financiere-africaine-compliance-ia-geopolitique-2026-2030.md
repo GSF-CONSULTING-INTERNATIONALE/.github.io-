@@ -368,4 +368,4 @@ Nous explorerons la prospective stratégique et la résilience réglementaire à
 
 ---
 
-© 2026 GSF Consulting International — Analyses réservées à des fins d'information générale. Toute reproduction partielle ou totale est soumise à autorisation expresse. **[Mentions légales](https://gsfconsultinginternational.com/mentions-legales/)** · **[Politique de confidentialité](https://gsfconsultinginternational.com/politique-confidentialite/)**
+© 2026 GSF Consulting International — Analyses réservées à des fins d'information générale. Toute reproduction partielle ou totale est soumise à autorisation expresse. **[Mentions légales](https://gsfconsultinginternational.com/mentions-legales/)** · **[Politique de confidentialité](https://gsfconsultinginternational.com/politique-de-confidentialite/)**

@@ -8,7 +8,6 @@ tags: [IA, OHADA, AUPSRVE 2023, Souveraineté Cognitive, Contrats intelligents, 
 author: "Gilles Sixte Feliho"
 image: uploads/ia-ohada-contrats-intelligents-souverainete-cognitive-aupsrve-2023.PNG
 excerpt: "Jurisprudence CCJA 2025 et arrêt Niger Lait : analyse des 5 erreurs fatales qui invalident les clauses IA devant les juges OHADA, et méthodologie ASC™ pour sécuriser juridiquement l'automatisation contractuelle."
-source_url: "https://gsfconsultinginternational.com/analyses/clause-ia-juges-ohada-5-erreurs-invalidantes/"
 permalink: /analyses/clause-ia-ohada-contrats-intelligents/
 ---
 
@@ -38,7 +37,7 @@ Ce cas illustre une réalité brutale : **73% des contrats avec clauses IA ne r�
 
 > **📌 Jurisprudence fraîche :** Le 11 mars 2025, le Tribunal de Commerce de Niamey a rendu un arrêt exemplaire (*Société Niger Lait c/ Banque Islamique du Niger*, JGT n°55-25). La défenderesse tentait de faire annuler une injonction de payer pour défaut de mention des intérêts dans la signification (violation article 8 AUPSRVE). Si le tribunal a rejeté l'argument car la banque n'avait pas réclamé ces sommes, il a souligné que **l'omission d'une mention prescrite entraîne la nullité textuelle** — sans préjudice à prouver. Une configuration légèrement différente aurait été fatale au créancier.
 >
-> **[📥 Télécharger le jugement complet (PDF)](uploads/jugement-niger-lait.pdf)**
+> **[📥 Télécharger le jugement complet (PDF)](/uploads/jugement-niger-lait.pdf)**
 
 ---
 

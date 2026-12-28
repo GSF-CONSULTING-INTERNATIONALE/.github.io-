@@ -8,7 +8,6 @@ tags: [Cybersécurité, LCB-FT, OHADA, UEMOA, CEMAC, IA, Souveraineté Numériqu
 author: "Gilles Sixte Feliho"
 image: uploads/infographie-cyber-lab-souveraine-ohada-gsf.md.PNG
 excerpt: "Analyse approfondie de la convergence entre cybersécurité et LCB-FT dans l'espace OHADA, soulignant l'importance de la souveraineté numérique et de l'IA pour la résilience financière."
-source_url: "https://gsfconsultinginternational.com/analyses/cybersecurite-lcb-angle-strategique-ohada/"
 permalink: /analyses/cyber-lab-souveraine-ohada/
 ---
 
